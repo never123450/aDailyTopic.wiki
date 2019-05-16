@@ -30,3 +30,5 @@
 * 2、继续遍历比较L1,L2两个链表各个元素是否相等，如果不相等则立即返回;如果比较到最后遍历结束，则说明是回文; 因此通过一次遍历就知道这个链表是否为回文。时间复杂度为O(n)。
 
 参考：[LRU](https://github.com/never123450/aDailyTopic/tree/master/src/main/java/LRU)
+
+练习题LeetCode对应编号:206，141，21，19，876。
